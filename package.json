@@ -1,7 +1,7 @@
 {
   "name": "providers-step-2",
   "version": "0.0.1",
-  "description": "",
+  "description": "NestJS API для получения случайных цитат",
   "author": "",
   "private": true,
   "license": "UNLICENSED",
